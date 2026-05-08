@@ -1,5 +1,14 @@
 package ni.edu.uam.modelos;
 
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import lombok.ToString;
+
+@Getter
+@Setter
+@NoArgsConstructor
+@ToString
 public class Producto {
     private Long id;
     private String nombre;
@@ -7,4 +16,5 @@ public class Producto {
     private double precioCompra;
     private double precioVenta;
     private int cantidad;
+
 }
